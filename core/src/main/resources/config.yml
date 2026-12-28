@@ -1,0 +1,13 @@
+# Цвета и градиенты в формате MiniMessage. После изменений: /egg reload
+title: "<bold><gradient:#00e5ff:#2962ff>WATERBUCK</gradient></bold>"
+lines:
+  - "<gradient:#00e5ff:#2962ff><st>                  </st>"
+  - "<gradient:#80deea:#448aff>Ник: <name>"
+  - "<gradient:#448aff:#80deea>Команда: <team>"
+  - "<gradient:#80deea:#448aff>КД: <kills> / <deaths>"
+  - "<gradient:#448aff:#80deea>Яички: <eggs>"
+  - "<gradient:#2962ff:#00e5ff><st>                  </st>"
+  - "<gradient:#00e5ff:#2962ff>water.peniscraft.pro"
+no-team: "нет"
+start-balance: 0
+buy-message: "<gradient:#00e5ff:#2962ff>Яички купить можно в тг у @renal_kali</gradient>"

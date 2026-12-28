@@ -1,0 +1,13 @@
+# цены в яичках
+prices:
+  EXPLOSION: 25
+  DISMEMBER: 35
+  BURN: 35
+  STAKE: 40
+  TORNADO: 33
+  ANVIL: 47
+  ANGEL: 55
+  METEOR: 45
+  BLACK_HOLE: 45
+  UFO: 50
+color-price: 10

@@ -1,0 +1,12 @@
+name: EggCore
+version: '1.0'
+main: me.eggcore.EggCore
+api-version: '1.21'
+depend: [EggEffects]
+softdepend: [TeamSystem, TAB]
+commands:
+  egg:
+    description: Яички
+permissions:
+  eggcore.admin:
+    default: op

@@ -1,0 +1,11 @@
+name: EggEffects
+version: '1.0'
+main: me.fx.EggEffects
+api-version: '1.21'
+commands:
+  effects:
+    description: Меню эффектов
+permissions:
+  eggeffects.free:
+    description: Все эффекты бесплатно (для проверки)
+    default: false
